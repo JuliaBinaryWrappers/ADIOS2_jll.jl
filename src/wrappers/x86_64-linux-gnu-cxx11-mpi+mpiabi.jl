@@ -7,6 +7,7 @@ using CompilerSupportLibraries_jll
 using HDF5_jll
 using Libffi_jll
 using MGARD_jll
+using SZ3_jll
 using ZeroMQ_jll
 using Zstd_jll
 using libpng_jll
@@ -16,15 +17,15 @@ using yaml_cpp_jll
 using zfp_jll
 using MPIABI_jll
 JLLWrappers.@generate_wrapper_header("ADIOS2")
-JLLWrappers.@declare_library_product(libadios2_c, "libadios2_c.so.2.11")
-JLLWrappers.@declare_library_product(libadios2_c_mpi, "libadios2_c_mpi.so.2.11")
-JLLWrappers.@declare_library_product(libadios2_core, "libadios2_core.so.2.11")
-JLLWrappers.@declare_library_product(libadios2_core_mpi, "libadios2_core_mpi.so.2.11")
-JLLWrappers.@declare_library_product(libadios2_cxx, "libadios2_cxx.so.2.11")
-JLLWrappers.@declare_library_product(libadios2_cxx_mpi, "libadios2_cxx_mpi.so.2.11")
+JLLWrappers.@declare_library_product(libadios2_c, "libadios2_c.so.2.12")
+JLLWrappers.@declare_library_product(libadios2_c_mpi, "libadios2_c_mpi.so.2.12")
+JLLWrappers.@declare_library_product(libadios2_core, "libadios2_core.so.2.12")
+JLLWrappers.@declare_library_product(libadios2_core_mpi, "libadios2_core_mpi.so.2.12")
+JLLWrappers.@declare_library_product(libadios2_cxx, "libadios2_cxx.so.2.12")
+JLLWrappers.@declare_library_product(libadios2_cxx_mpi, "libadios2_cxx_mpi.so.2.12")
 JLLWrappers.@declare_executable_product(bpls)
 function __init__()
-    JLLWrappers.@generate_init_header(Blosc2_jll, Bzip2_jll, CompilerSupportLibraries_jll, HDF5_jll, Libffi_jll, MGARD_jll, ZeroMQ_jll, Zstd_jll, libpng_jll, protoc_jll, pugixml_jll, yaml_cpp_jll, zfp_jll, MPIABI_jll, MPIPreferences)
+    JLLWrappers.@generate_init_header(Blosc2_jll, Bzip2_jll, CompilerSupportLibraries_jll, HDF5_jll, Libffi_jll, MGARD_jll, SZ3_jll, ZeroMQ_jll, Zstd_jll, libpng_jll, protoc_jll, pugixml_jll, yaml_cpp_jll, zfp_jll, MPIABI_jll, MPIPreferences)
     JLLWrappers.@init_library_product(
         libadios2_c,
         "lib/libadios2_c.so",

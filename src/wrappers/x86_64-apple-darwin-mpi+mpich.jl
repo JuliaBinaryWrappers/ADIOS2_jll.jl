@@ -7,6 +7,7 @@ using CompilerSupportLibraries_jll
 using HDF5_jll
 using Libffi_jll
 using MGARD_jll
+using SZ3_jll
 using ZeroMQ_jll
 using Zstd_jll
 using libpng_jll
@@ -16,48 +17,48 @@ using yaml_cpp_jll
 using zfp_jll
 using MPICH_jll
 JLLWrappers.@generate_wrapper_header("ADIOS2")
-JLLWrappers.@declare_library_product(libadios2_c, "@rpath/libadios2_c.2.11.dylib")
-JLLWrappers.@declare_library_product(libadios2_c_mpi, "@rpath/libadios2_c_mpi.2.11.dylib")
-JLLWrappers.@declare_library_product(libadios2_core, "@rpath/libadios2_core.2.11.dylib")
-JLLWrappers.@declare_library_product(libadios2_core_mpi, "@rpath/libadios2_core_mpi.2.11.dylib")
-JLLWrappers.@declare_library_product(libadios2_cxx, "@rpath/libadios2_cxx.2.11.dylib")
-JLLWrappers.@declare_library_product(libadios2_cxx_mpi, "@rpath/libadios2_cxx_mpi.2.11.dylib")
+JLLWrappers.@declare_library_product(libadios2_c, "@rpath/libadios2_c.2.12.dylib")
+JLLWrappers.@declare_library_product(libadios2_c_mpi, "@rpath/libadios2_c_mpi.2.12.dylib")
+JLLWrappers.@declare_library_product(libadios2_core, "@rpath/libadios2_core.2.12.dylib")
+JLLWrappers.@declare_library_product(libadios2_core_mpi, "@rpath/libadios2_core_mpi.2.12.dylib")
+JLLWrappers.@declare_library_product(libadios2_cxx, "@rpath/libadios2_cxx.2.12.dylib")
+JLLWrappers.@declare_library_product(libadios2_cxx_mpi, "@rpath/libadios2_cxx_mpi.2.12.dylib")
 JLLWrappers.@declare_executable_product(bpls)
 function __init__()
-    JLLWrappers.@generate_init_header(Blosc2_jll, Bzip2_jll, CompilerSupportLibraries_jll, HDF5_jll, Libffi_jll, MGARD_jll, ZeroMQ_jll, Zstd_jll, libpng_jll, protoc_jll, pugixml_jll, yaml_cpp_jll, zfp_jll, MPICH_jll, MPIPreferences)
+    JLLWrappers.@generate_init_header(Blosc2_jll, Bzip2_jll, CompilerSupportLibraries_jll, HDF5_jll, Libffi_jll, MGARD_jll, SZ3_jll, ZeroMQ_jll, Zstd_jll, libpng_jll, protoc_jll, pugixml_jll, yaml_cpp_jll, zfp_jll, MPICH_jll, MPIPreferences)
     JLLWrappers.@init_library_product(
         libadios2_c,
-        "lib/libadios2_c.2.11.0.dylib",
+        "lib/libadios2_c.2.12.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libadios2_c_mpi,
-        "lib/libadios2_c_mpi.2.11.0.dylib",
+        "lib/libadios2_c_mpi.2.12.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libadios2_core,
-        "lib/libadios2_core.2.11.0.dylib",
+        "lib/libadios2_core.2.12.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libadios2_core_mpi,
-        "lib/libadios2_core_mpi.2.11.0.dylib",
+        "lib/libadios2_core_mpi.2.12.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libadios2_cxx,
-        "lib/libadios2_cxx.2.11.0.dylib",
+        "lib/libadios2_cxx.2.12.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libadios2_cxx_mpi,
-        "lib/libadios2_cxx_mpi.2.11.0.dylib",
+        "lib/libadios2_cxx_mpi.2.12.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
